@@ -1,4 +1,4 @@
-### DAPC posterior probabilities (K = 3; three reference species: *M. chilensis*, *M. platensis*, and *M. galloprovincialis*)
+### DAPC posterior probabilities per-individual (K = 3; three reference species: *M. chilensis*, *M. platensis*, and *M. galloprovincialis*)
 
 id	Mg	Mp	Mch
 PBUY01	0,0000	0,0000	1,0000
