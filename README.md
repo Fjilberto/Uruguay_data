@@ -1,5 +1,7 @@
 # SNP Genotypes for reference samples and studied locations (Rio de la Plata, South of Chile, Magallanes, Tierra del Fuego and Falkland Islands)
 
+# This repository also includes the complete per-individual probability outputs per-individual from each used method.
+
 Reference samples:
 
 Species Code Location Country N° Individuals 
@@ -74,3 +76,23 @@ PNCL 	Puerto Navarino 	Chile 	2020 	-54,9249/-68,3245 	20 
 PWCL 	Puerto Williams 	Chile 	2020 	-54,9340/-67,6146 	28
 
 #: Locations analyze previously by Zbawicka et al., 2018. * Locations analyze with more individuals by Jilberto et al., 2024. 
+
+## Repository Structure
+
+```text
+Uruguay_data
+.
+├── README.md
+├── genotypes/
+│   └── uruprocesado80v2.gen
+├── six_reference_species/
+│   └── geneclass6r
+├── three_reference_species/
+│   ├── dapc3r
+│   ├── geneclass3r
+│   └── structure3r
+└── two_reference_species/
+    ├── dapc2r
+    ├── geneclass2r
+    ├── newhybrids2r
+    └── structure2r
