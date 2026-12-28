@@ -1,4 +1,4 @@
-# SNP Genotype data for reference samples and studied locations (Rio de la Plata, South of Chile, Magallanes, Tierra del Fuego and Falkland Islands)
+# SNP Genotypes for reference samples and studied locations (Rio de la Plata, South of Chile, Magallanes, Tierra del Fuego and Falkland Islands)
 
 Reference samples:
 
