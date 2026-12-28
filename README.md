@@ -33,7 +33,7 @@ PEUY 	Puerto del Este 	Uruguay 	2018 	-34,961/-54,9554 	24 
 
 PRUY 	Piriápolis 	Uruguay 	2016 	-34,8819/-55,2855 	20 
 
-BSAR # 	Buenos Aires 	Argentina 	2012 	-36,5700/-56,6800 	30 
+BSAR# 	Buenos Aires 	Argentina 	2012 	-36,5700/-56,6800 	30 
 
 MPAR# 	Mar del Plata 	Argentina 	2014 	-37,9427/-57,5900 	30 
 
