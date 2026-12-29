@@ -1,6 +1,6 @@
 # SNP Genotypes for reference samples and studied locations (Rio de la Plata, South of Chile, Magallanes, Tierra del Fuego and Falkland Islands)
 
-# This repository also includes the complete per-individual probability outputs per-individual from each used method.
+# This repository also includes the complete per-individual probability outputs from each used method.
 
 Reference samples:
 
